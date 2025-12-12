@@ -1,0 +1,110 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-align: center;
+}
+
+
+body { 
+font-family: Arial, sans-serif;
+background: url('7901109.jpg');
+background-size: cover; 
+background-position: center;
+display: flex;
+justify-content: center;     
+    align-items: center;
+}
+
+image {
+  mask-image: url('pie.jpg');
+background-color: transparent;
+}
+
+
+
+
+
+
+.card {
+background: rgba(255, 200, 150, 0.65);
+padding: 50px 60px;
+border-radius: 1px;
+backdrop-filter: blur(6px);
+}
+
+
+.menu-header {
+text-align: center;
+margin-bottom: 40px;
+}
+
+
+.brand {
+font-size: 32px;
+font-weight: 900;
+color: #004400;
+}
+
+
+.tagline {
+margin-top: -5px;
+color: #333;
+}
+
+
+.divider {
+margin: 10px 0 20px;
+border: none;
+height: 2px;
+background: #5a0000;
+}
+
+
+.section-title {
+font-size: 24px;
+font-weight: bold;
+margin: 20px 0 10px;
+text-align: center;
+color: #3a0000;
+}
+
+
+.prices {
+list-style: none;
+margin-bottom: 20px;
+}
+
+
+.prices li {
+display: flex;
+justify-content: space-between;
+padding: 6px 0;
+font-size: 16px;
+}
+
+
+.card-footer {
+text-align: center;
+margin-top: 25px;
+}
+
+
+.website {
+color: #0033dd;
+text-decoration: none;
+}
+
+
+.website:hover {
+text-decoration: underline;
+}
+
+
+.address {
+margin-top: 5px;
+font-style: normal;
+color: #222;
+}
+
+
